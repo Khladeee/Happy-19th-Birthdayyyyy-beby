@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Happy Birthday</title>
+    <meta
+      name="claude:search"
+      content="A birthday website with a greeting and photo frame, a bouquet of pixel tulips that drop petals when tapped, a letter in an envelope and 19 kisses to collect. Dark, pink, romantic style."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,500;1,400&family=Nunito:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button id="intro">
+      <i></i><span>A letter for your birthday. Tap to open.</span>
+    </button>
+
+    <section class="on">
+      <h1>Happy Birthday, my love</h1>
+      <div class="frame" style="cursor: default">
+        <img src="photo.jpg" alt="The two of us in a round mirror" />
+      </div>
+      <button class="next">See your flowers</button>
+    </section>
+
+    <section id="s-flowers">
+      <h2>Tulips for you</h2>
+      <p>Tap a tulip to drop petals. Drag to turn the bouquet.</p>
+      <canvas
+        id="c"
+        width="680"
+        height="1040"
+        aria-label="Pink tulip bouquet. Tap to drop petals."
+      ></canvas>
+      <button class="next">Read your letter</button>
+    </section>
+
+    <section>
+      <h2>A letter for you</h2>
+      <button class="env" id="env" aria-label="Open the letter">💌</button>
+      <div class="letter" id="letter" hidden>
+        <p>Happy 19th Birthday, my rytchieebaby,</p>
+        <p>
+          Happy birthday. Today is all about you, and I want you to know how
+          glad I am that you were born.
+        </p>
+        <p>
+          Happiest birthday to you, my love! I hope today reminds you of how
+          special you are and how much you deserve all the happiness in this
+          world. Another year has passed, and I'm so proud of the person you're
+          becoming. I know life hasn't always been easy, and there are still so
+          many things you're figuring out, but I hope you never forget how
+          capable, strong, and amazing you are.
+        </p>
+
+        <p>
+          As you enter another chapter of your life, I wish you nothing but good
+          things. I hope you achieve the dreams you've been working so hard for,
+          experience the things you've always wanted, and meet opportunities
+          that will help you grow. I hope you never lose yourself while chasing
+          the future you want. Always remember to take your time, enjoy the
+          little things, and appreciate how far you've already come.
+        </p>
+
+        <p>
+          I also want to thank you for being part of my life. Thank you for all
+          the memories, the conversations, the laughter, and even the little
+          moments that might seem ordinary but mean so much to me. Even with the
+          distance between us, I hope you know that you are always someone I
+          genuinely want to see happy. I may not always find the perfect words
+          or know exactly how to make things better, but please know that I care
+          about you so much.
+        </p>
+
+        <p>
+          I hope this new age brings you more reasons to smile, more peaceful
+          days, less worries, and countless blessings. When things get
+          difficult, I hope you remember that you don't have to have everything
+          figured out right away. You're still growing, learning, and
+          discovering more about yourself, and that's perfectly okay.
+        </p>
+
+        <p>
+          Happy 19th birthday once again, my lovelove. I'm so grateful that I
+          get to celebrate another year of your existence. I hope I get to
+          witness more of your milestones, celebrate more of your achievements,
+          and make more beautiful memories with you.
+        </p>
+        <p>
+          I hope this year brings you everything you've been quietly wishing
+          for. I'll be right here cheering for you.
+        </p>
+        <p>All my love,<br />Me</p>
+      </div>
+      <button class="next">Hear your songs</button>
+    </section>
+
+    <section id="s-tape">
+      <h2>Songs for you</h2>
+      <svg class="tape" viewBox="0 0 320 200" aria-hidden="true">
+        <rect x="6" y="6" width="308" height="188" rx="14" fill="#b9bd96" />
+        <rect x="24" y="22" width="272" height="128" rx="8" fill="#eee8cf" />
+        <text
+          x="160"
+          y="50"
+          text-anchor="middle"
+          font-family="Georgia"
+          font-style="italic"
+          font-size="18"
+          fill="#24382c"
+        >
+          Songs for you
+        </text>
+        <rect x="70" y="72" width="180" height="56" rx="28" fill="#4a2f2c" />
+        <g class="spin">
+          <circle cx="104" cy="100" r="24" fill="#fbf4e2" />
+          <circle
+            cx="104"
+            cy="100"
+            r="12"
+            fill="none"
+            stroke="#3f3326"
+            stroke-width="9"
+            stroke-dasharray="6 6.6"
+          />
+        </g>
+        <g class="spin">
+          <circle cx="216" cy="100" r="24" fill="#fbf4e2" />
+          <circle
+            cx="216"
+            cy="100"
+            r="12"
+            fill="none"
+            stroke="#3f3326"
+            stroke-width="9"
+            stroke-dasharray="6 6.6"
+          />
+        </g>
+        <path d="M70 194l20-34h140l20 34z" fill="#a4a983" />
+        <text x="160" y="180" text-anchor="middle" font-size="18">
+          🌼 🎀 🌸
+        </text>
+      </svg>
+      <button class="song play" data-song="sila">
+        <span>Sila<br /><small>SUD</small></span
+        ><span class="state">▶ Play</span>
+      </button>
+      <button class="song play" data-song="cloud9">
+        <span>Cloud 9<br /><small>For you</small></span
+        ><span class="state">▶ Play</span>
+      </button>
+      <div class="liner">
+        Hey you,<br /><br />I made you a little mixtape, one song for how I see
+        you and one for how I feel. Press play.
+      </div>
+      <button class="next">Collect your 19 kisses</button>
+    </section>
+
+    <section>
+      <h2>19 kisses</h2>
+      <p><b id="count">0</b> of 19 collected</p>
+      <div class="kisses" id="kisses"></div>
+      <p id="note" aria-live="polite">Tap a kiss to open it.</p>
+      <button class="next">Start again</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
